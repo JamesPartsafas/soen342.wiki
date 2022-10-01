@@ -1,5 +1,5 @@
 # Meeting 1 (Tuesday September 20, 2022)
-Attendees:Daniel Soldera, Ghaith Chrit, Tony Yang,Jan Mikhail Alexei Ong, James Partsafas  ,Divleen Kaur Ahluwalia ,Xavier Morgan-Tracy ,Chad Buck ID  Christina Darstbanian(Team leader)
+Attendees:Daniel Soldera, Ghaith Chrit, Tony Yang,Jan Mikhail Alexei Ong, James Partsafas  ,Divleen Kaur Ahluwalia ,Xavier Morgan-Tracy ,Chad Buck   Christina Darstbanian(Team leader)
 
 Participation/meeting  Platform: Online discord Call.
 
