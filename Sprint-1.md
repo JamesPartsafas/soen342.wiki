@@ -29,3 +29,36 @@ Questions for the team leader to ask/interview project coordinator Ahmed Rebei:
 3. How is the comparative study different from Ghaith & Jan’s section
 4. Values of the project
 5. detailed rubik requirements 
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Meeting 2 (Sunday September 24, 2022)
+Attendees:Tony Yang,Chad Buck and Christina Darstbanian(Team leader)
+
+Participation/meeting  Platform: Online discord Call.
+
+Discussion about Features to implement and the site in general:
+* Very detailed discussion about site features
+* Detailed discussion about what each user type has access to 
+* discussion about constraints and limitations of the site
+* discussing division of tasks specific for elicitation 
+ 
+Separation of Tasks:
+*elicitation technique of background research: chad and Christina
+*elicitation technique interview: Christina
+*organizing and formal presentation: Tony
+
+Questions for the team leader to ask/interview project coordinator Ahmed Rebei:
+1. AR/VR Support suggested feature after opening a vote among 9 members of the group
+
+
