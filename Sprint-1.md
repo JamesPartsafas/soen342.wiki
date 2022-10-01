@@ -54,9 +54,9 @@ Discussion about Features to implement and the site in general:
 * discussing division of tasks specific for elicitation 
  
 Separation of Tasks:
-*elicitation technique of background research: chad and Christina
-*elicitation technique interview: Christina
-*organizing and formal presentation: Tony
+* elicitation technique of background research: chad and Christina
+* elicitation technique interview: Christina
+* organizing and formal presentation: Tony
 
 Questions for the team leader to ask/interview project coordinator Ahmed Rebei:
 1. AR/VR Support suggested feature after opening a vote among 9 members of the group
