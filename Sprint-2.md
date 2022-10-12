@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 1 11 OCTOBER 9:00 PM 
 
 Attendees:Daniel Soldera, Ghaith Chrit, Tony Yang,Jan Mikhail Alexei Ong, James Partsafas ,Divleen Kaur Ahluwalia ,Xavier Morgan-Tracy ,Chad Buck Christina Darstbanian(Team leader)
 
