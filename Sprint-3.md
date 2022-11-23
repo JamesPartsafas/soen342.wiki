@@ -21,7 +21,7 @@ Questions for Professor or TA:
 5. How to write Validation of the Requirements in the presentation slides?
 6. Format of the gui
 7. Whether references from earlier parts of the project need to be included?
-8. Whether the presentation is in person or online?
+
  
 
 
