@@ -1,6 +1,8 @@
 # Meeting November 22nd, 2022 9pm to 9:20pm
 Attendees:Daniel Soldera, Ghaith Chrit, Tony Yang, Jan Mikhail Alexei Ong, James Partsafas, Divleen Kaur Ahluwalia, Xavier Morgan-Tracy, Chad Buck, Christina Darstbanian(Team leader)
 
+Participation/meeting Platform: Online discord Call.
+
 Actions performed:
 * Determined who the presentation is to be performed by: Daniel and James
 * Tasks for report divided into gui, quality assurance, change management, presentation slides and github management.
